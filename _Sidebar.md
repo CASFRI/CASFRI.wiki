@@ -7,7 +7,7 @@
 
 **LYR attributes**
 
-* [[structure_per|structure_per]
+* [[structure_per|structure_per]]
 * [[layer|layer]]
 * [[layer_rank|layer_rank]]
 * [[productive_for|productive_for]]
