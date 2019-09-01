@@ -1,3 +1,3 @@
 Welcome to the CASFRI wiki!
 
-This wiki is intended to be used to add and organize notes and other material that are relevant to the project and can provide context to the project. The main focus is on the CASFRI specification documents and the CASFRI translation tables and code. The wiki is organized by inventory groups (e.g., AB Inventories) and can be accessed by clicking on one of the links on the right hand side of the page.
+This wiki is intended to be used to add and organize notes and other material that are relevant to the project and can provide context to the project. The main focus is on the CASFRI specification documents and the CASFRI translation tables and code. The wiki is organized by attribute groups (e.g., LYR Inventories) and can be accessed by clicking on one of the links on the right hand side of the page.
