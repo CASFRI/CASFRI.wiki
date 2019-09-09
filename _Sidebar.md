@@ -1,7 +1,7 @@
 **Introduction**
 
-* [[overview|overview]]
-* [[template|template]]
+* [[Meeting notes|meetings]]
+* [[Attribute template|template]]
 
 ----
 
