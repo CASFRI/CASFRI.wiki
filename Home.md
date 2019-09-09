@@ -7,7 +7,7 @@ Priority issues:
   * Criteria for including/excluding polygons in LYR, NFL, DST
   * Dealing with more than one forest layer
   * Can multiple layers occur in DST or NFL attributes?
-  * Verirication/validation of attributes
+  * Verification/validation of attributes
 
 Priority attributes:
 
