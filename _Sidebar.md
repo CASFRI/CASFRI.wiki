@@ -2,7 +2,7 @@
 
 * [[Meeting notes|meetings]]
 * [[Attribute template|template]]
-* [[General issues|issues]]
+* [[Database structure|database]]
 
 ----
 
