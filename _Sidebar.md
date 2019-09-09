@@ -1,4 +1,4 @@
-**Introduction**
+**General**
 
 * [[Meeting notes|meetings]]
 * [[Attribute template|template]]
