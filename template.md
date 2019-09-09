@@ -1,10 +1,8 @@
-# Attribute template
-
 The objective of the proposed attribute template is to provide structure and consistency in the way each attribute is described, including a general description, acceptable values and error codes, and general and specific rules for implementing the translation from source inventories to the CASFRI standard.
 
 ---
 
-## Attribute name e.g., PRODUCTIVE_FOR
+## Attribute name
 
 ### Introduction
 
