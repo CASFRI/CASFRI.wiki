@@ -24,15 +24,15 @@ Productive forest is forest land capable of producing trees for forest operation
 
 **Table 1**. Acceptable values for productive\_for based on CAS\_04 code and notes.
 
-| **Value** | **Description**                                              |
-| --------- | ------------------------------------------------------------ |
-| NP        | Non-productive forest - poor forest types on rocky or wet sites |
-| PF        | Productive forest - any other forest                         |
-| PP        | Productive potential                                         |
-| SC        | Scrub Coniferous - scrub coniferous trees on poor sites      |
-| SD        | Scrub Deciduous - scrub deciduous trees on poor sites        |
-| TM        | Treed muskeg - treed wetland sites                           |
-| TR        | Treed rock                                                   |
+| **Value** | **Description** |
+| --- | --- |
+| NP | Non-productive forest - poor forest types on rocky or wet sites |
+| PF | Productive forest - any other forest |
+| PP | Productive potential |
+| SC | Scrub Coniferous - scrub coniferous trees on poor sites |
+| SD | Scrub Deciduous - scrub deciduous trees on poor sites |
+| TM | Treed muskeg - treed wetland sites |
+| TR | Treed rock |
 
 
 
@@ -82,12 +82,10 @@ The more recent inventories, starting with BC08, include an attribute called FOR
 > - the polygon is inventory Standard “V” or “I” and is not classified in the BC Land Classification Scheme Level 1 Unknown (U) AND 
 > - is not classified in the BC Land Classification Scheme Level 3 Alpine (A) And has a site index value greater than or equal to 5
 
-```
-if for_mgmt_land_base_ind = "Y":
-    productive_for = "PF"
-else:
-    productive_for = "PP"
-```
+    if for_mgmt_land_base_ind = "Y":
+        productive_for = "PF"
+    else:
+        productive_for = "PP"
 
 **Option 2 - CAS04**
 
@@ -97,21 +95,17 @@ else:
 
 AB06
 
-```
-if mod1 != "CC" & species_1 =="EMPTY_STRING" & (crown_closure_upper!=-9998 | height_upper!=-9999):
-    productive_for = "PP"
-else:
-	productive_for = "PF"
-```
+    if mod1 != "CC" & species_1 =="EMPTY_STRING" & (crown_closure_upper!=-9998 | height_upper!=-9999):
+        productive_for = "PP"
+    else:
+    	productive_for = "PF"
 
 AB16
 
-```
-if modcon1!="CC" & species_1=="EMPTY_STRING" & (crown_closure_upper!=-9998 | height_upper!=-9999):
-    productive_for = "PP"
-else:
-    productive_for = "PF"
-```
+    if modcon1!="CC" & species_1=="EMPTY_STRING" & (crown_closure_upper!=-9998 | height_upper!=-9999):
+        productive_for = "PP"
+    else:
+        productive_for = "PF"
 
 #### New Brunswick
 
@@ -149,12 +143,10 @@ else:
 
 This approach is similar to the one used in CAS04 (based on the Perl code).
 
-```
-if (crown_closure = null/invalid OR height = null/invalid) OR (fst = 0 AND trt != "" OR trt != "CC")):
-    productive_for = "PF"
-else:
-    productive_for = "PP"
-```
+    if (crown_closure = null/invalid OR height = null/invalid) OR (fst = 0 AND trt != "" OR trt != "CC")):
+        productive_for = "PF"
+    else:
+        productive_for = "PP"
 
 
 
@@ -162,16 +154,16 @@ else:
 
 Unproductive forest is forest land not capable of producing trees for forest operations. They are usually wetlands, very dry sites, exposed sites, rocky sites, higher elevation sites, or those sites with shallow or poor soils. The detailed table, CAS codes, and conversion rule sets are presented in Appendix 12.
 
-| **Field: UNPRODUCTIVE\_FOREST**                              | **Attribute Value** |
-| ------------------------------------------------------------ | ------------------- |
-| Treed Muskeg - treed wetland sites                           | TM                  |
-| Open Muskeg - open (\&lt;10% trees) wetland sites            | OM                  |
-| Alpine forest - high elevation forest usually above 1800 m   | AL                  |
-| Scrub Deciduous - scrub deciduous trees on poor sites        | SD                  |
-| Scrub Coniferous - scrub coniferous trees on poor sites      | SC                  |
-| Non Productive Forest - poor forest types on rocky or wet sites | NP                  |
-| Productive Forest - any other forest                         | P                   |
-| Blank - no value                                             | NA                  |
+| **Field: UNPRODUCTIVE\_FOREST** | **Attribute Value** |
+| --- | --- |
+| Treed Muskeg - treed wetland sites | TM |
+| Open Muskeg - open (\&lt;10% trees) wetland sites | OM |
+| Alpine forest - high elevation forest usually above 1800 m | AL |
+| Scrub Deciduous - scrub deciduous trees on poor sites | SD |
+| Scrub Coniferous - scrub coniferous trees on poor sites | SC |
+| Non Productive Forest - poor forest types on rocky or wet sites | NP |
+| Productive Forest - any other forest | P |
+| Blank - no value | NA |
 
 
 
