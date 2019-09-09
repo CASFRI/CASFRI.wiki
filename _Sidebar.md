@@ -1,3 +1,1 @@
-**General**
-
-* [[Meeting notes|meetings]]
+ 
