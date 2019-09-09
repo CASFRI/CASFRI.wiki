@@ -5,6 +5,12 @@
 
 ----
 
+**CAS attributes**
+
+* [[stand_structure|stand_structure]]
+
+---
+
 **LYR attributes**
 
 * [[structure_per|structure_per]]
