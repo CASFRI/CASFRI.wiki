@@ -1,6 +1,6 @@
 # WORKFLOW TO TEST ONE INVENTORY
 
-Updated by PV on 2020-01-07
+Updated by PV on 2020-01-09
 
 We'll use the BC10 inventory as an example.
 
@@ -23,23 +23,25 @@ Make sure a conversion script exists and run it at the windows or bash command l
 Check that the table has been created in PostgreSQL.
 
 
-## STEP 3 - UPDATE TT ENGINE AND HELPER FUNCTIONS (IF NEEDED)
+## STEP 3 - UPDATE TT ENGINE (IF NEEDED)
 
 Update engine:
-
+  - DROP EXTENSION table_translation_framework CASCADE;
   - Copy the configSample.bat (or the configSample.sh) file to config.bat (or config.sh) and edit it to set the path to your version of PostgreSQL.
   - Open a shell and CD to this folder.
-  - Run install.bat (or install.sh). This will install the framework as a PostgreSQL extension.
+  - Run install.bat (or install.sh). This will install the framework as a PostgreSQL extension. (ONLY DO THIS ONCE)
   - In a postgreSQL query tool window do: CREATE EXTENSION table_translation_framework;
 
-Update CASFRI helper functions by opening and running the following scripts in a postgreSQL query tool window:
+## STEP 4 - UPDATE HELPER FUNCTIONS (IF NEEDED)
+
+The helper functions should be re-installed if the engine has been updated (step 3), even if the helper functions have not changed. Update CASFRI helper functions by opening and running the following scripts in a postgreSQL query tool window:
   
   -  helperFunctionsCasfriUninstall.sql
   -  helperFunctionsCasfri.sql
   -  helperFunctionsCasfriTest.sql
 
 
-## STEP 4 - DROP AND LOAD TRANSLATION TABLES
+## STEP 5 - DROP AND LOAD TRANSLATION TABLES
 
 Load and run the following SQL script:
   - drop_tables.sql
