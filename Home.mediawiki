@@ -1,5 +1,5 @@
 Welcome to the <b>CASFRI</b> wiki!
 
-{{{text}}}
+{{large|text}}
 
 <div style="background-color:red;">Box</div>
